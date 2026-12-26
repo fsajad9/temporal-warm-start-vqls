@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Iteration-Matched Temporal Warm Starts for Variational Quantum Linear Solvers in Implicit Time Integration of Nonlinear and Fractional Differential Equations"
+type: software
+authors:
+  - given-names: Sajad
+    family-names: Fathi Hafshejani
+version: "0.1.0"
